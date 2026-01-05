@@ -3,6 +3,11 @@
 👤 Author
 
 Badal Singh
+
+Email singh.badal3375@gmail.com 
+
+
+
 Data Analyst / Data Scientist
 
 
